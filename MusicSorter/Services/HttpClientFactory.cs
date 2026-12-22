@@ -18,7 +18,7 @@ internal static class SharedHttp
             Timeout = TimeSpan.FromSeconds(20)
         };
         c.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("MusicSorter", "1.0"));
-        c.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("(github.com/stefs-time/music)"));
+        c.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("(github.com/stefs-time/music-sorter)"));
         c.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
         return c;
     }
